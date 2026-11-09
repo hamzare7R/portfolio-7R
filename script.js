@@ -434,3 +434,30 @@ if (themeToggleBtn) {
   langBox.id = langBox.id || 'langSwitch';
   syncLabel();
 })();
+
+
+
+/* ===== Cursor glow for the animated background ===== */
+(function () {
+  const fx = document.querySelector('.bg-fx');
+  if (!fx) return;
+  const glow = fx.querySelector('.cursor-glow');
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!glow || !fine || calm) return;
+
+  let x = -999, y = -999, ticking = false;
+  window.addEventListener('pointermove', (e) => {
+    x = e.clientX; y = e.clientY;
+    fx.classList.add('has-pointer');
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(() => {
+        fx.style.setProperty('--mx', x + 'px');
+        fx.style.setProperty('--my', y + 'px');
+        ticking = false;
+      });
+    }
+  }, { passive: true });
+  document.addEventListener('pointerleave', () => fx.classList.remove('has-pointer'));
+})();
