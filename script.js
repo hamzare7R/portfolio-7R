@@ -1,9 +1,9 @@
 // Portfolio website behavior
 const translations = {
   ar: {
-    "hero.eyebrow": "Graphic Designer & Digital Content Creator",
-    "hero.title": "حمزة - مصمم جرافيك ومبدع محتوى رقمي",
-    "hero.text": "أدمج بين الدقة في بيئة الموانئ وعمليات التبادل التجاري في Tanger Med وبين الإبداع في تصميم الهوية، التسويق الرقمي، والمحتوى المرئي لخلق تجارب بصرية احترافية تؤثر وتبني ثقة العلامة.",
+    "hero.eyebrow": "Digital Brand Designer & Web Developer",
+    "hero.title": "مصمم هويات العلامات التجارية ومطور ويب رقمي",
+    "hero.text": "أجمع بين الدقة والتنظيم اللذين اكتسبتهما من العمل في بيئة الموانئ والعمليات التجارية بـ Tanger Med، وبين الإبداع في تصميم الهويات البصرية وتطوير المواقع والتجارب الرقمية. أهدف إلى تقديم حلول احترافية تجمع بين الجمالية والوظيفة، وتعزز حضور العلامات التجارية وثقة عملائها.",
     "hero.primaryBtn": "تصفح أعمالي",
     "hero.secondaryBtn": "تواصل معي",
     "hero.meta1": "خبرة ميدانية في الموانئ",
@@ -53,9 +53,9 @@ const translations = {
     "contact.error": "تعذّر إرسال الرسالة. حاول مرة أخرى أو راسلني عبر البريد الإلكتروني."
   },
   en: {
-    "hero.eyebrow": "Graphic Designer & Digital Content Creator",
-    "hero.title": "Hamza - Graphic Designer & Digital Content Creator",
-    "hero.text": "I combine the precision of port and trade operations at Tanger Med with creativity in brand identity, digital marketing, and visual content, to create professional visual experiences that make an impact and build brand trust.",
+    "hero.eyebrow": "Digital Brand Designer & Web Developer",
+    "hero.title": "Hamza — Digital Brand Designer & Web Developer",
+    "hero.text": "I combine the precision and organizational skills gained from working in port and trade operations at Tanger Med with creativity in brand identity design, web development, and digital experiences. My goal is to create professional solutions that balance visual appeal and functionality while strengthening brand presence and customer trust.",
     "hero.primaryBtn": "View my work",
     "hero.secondaryBtn": "Contact me",
     "hero.meta1": "Hands-on port experience",
@@ -106,8 +106,8 @@ const translations = {
   },
   de: {
     "hero.eyebrow": "Grafikdesigner & Digital Content Creator",
-    "hero.title": "Hamza Reggaoui - Grafikdesigner & Digitaler Content Creator",
-    "hero.text": "Ich kombiniere Präzision in der Hafen- und Logistikumgebung von Tanger Med mit kreativer Gestaltung, digitalem Marketing und visuellen Inhalten, um starke, professionelle Marken und digitale Erlebnisse zu schaffen.",
+    "hero.title": "Designer für digitale Markenidentitäten & Webentwickler",
+    "hero.text": "Ich verbinde die Präzision und das Organisationstalent, die ich durch meine Arbeit im Hafen- und Handelsumfeld von Tanger Med erworben habe, mit Kreativität in den Bereichen Markenidentität, Webentwicklung und digitale Erlebnisse. Mein Ziel ist es, professionelle Lösungen zu schaffen, die Ästhetik und Funktionalität vereinen und die Markenpräsenz sowie das Vertrauen der Kunden stärken.",
     "hero.primaryBtn": "Meine Arbeiten",
     "hero.secondaryBtn": "Kontakt aufnehmen",
     "hero.meta1": "Praxis in Hafenbetrieben",
@@ -158,8 +158,8 @@ const translations = {
   },
   fr: {
     "hero.eyebrow": "Graphiste & créateur de contenu digital",
-    "hero.title": "Hamza - Graphiste & créateur de contenu digital",
-    "hero.text": "J'associe la rigueur des opérations portuaires et d'échange commercial à Tanger Med à la créativité en identité visuelle, marketing digital et contenu visuel, pour créer des expériences visuelles professionnelles qui marquent et bâtissent la confiance.",
+    "hero.title": "Designer d’identité de marque digitale & Développeur web",
+    "hero.text": "J’associe la rigueur et le sens de l’organisation acquis dans l’environnement portuaire et les opérations commerciales de Tanger Med à ma créativité dans la conception d’identités visuelles, le développement web et les expériences numériques. Mon objectif est de créer des solutions professionnelles alliant esthétique et fonctionnalité, tout en renforçant la présence des marques et la confiance de leurs clients.",
     "hero.primaryBtn": "Voir mes projets",
     "hero.secondaryBtn": "Me contacter",
     "hero.meta1": "Expérience terrain portuaire",
