@@ -9,7 +9,7 @@ const translations = {
     "hero.meta1": "خبرة ميدانية في الموانئ",
     "hero.meta2": "مصمم مستقل ومبدع رقمي",
     "hero.meta3": "متعدد اللغات",
-    "hero.role": "Graphic Designer & Digital Creator",
+    "hero.role": "Digital Brand Designer & Web Developer",
     "hero.statYears": "سنوات خبرة",
     "hero.statProjects": "مشاريع",
     "about.eyebrow": "من أنا",
@@ -61,7 +61,7 @@ const translations = {
     "hero.meta1": "Hands-on port experience",
     "hero.meta2": "Freelance designer & digital creator",
     "hero.meta3": "Multilingual",
-    "hero.role": "Graphic Designer & Digital Creator",
+    "hero.role": "Digital Brand Designer & Web Developer",
     "hero.statYears": "Years of experience",
     "hero.statProjects": "Projects",
     "about.eyebrow": "About me",
@@ -105,7 +105,7 @@ const translations = {
     "nav.contact": "Contact"
   },
   de: {
-    "hero.eyebrow": "Grafikdesigner & Digital Content Creator",
+    "hero.eyebrow": "Designer für digitale Markenidentitäten & Webentwickler",
     "hero.title": "Designer für digitale Markenidentitäten & Webentwickler",
     "hero.text": "Ich verbinde die Präzision und das Organisationstalent, die ich durch meine Arbeit im Hafen- und Handelsumfeld von Tanger Med erworben habe, mit Kreativität in den Bereichen Markenidentität, Webentwicklung und digitale Erlebnisse. Mein Ziel ist es, professionelle Lösungen zu schaffen, die Ästhetik und Funktionalität vereinen und die Markenpräsenz sowie das Vertrauen der Kunden stärken.",
     "hero.primaryBtn": "Meine Arbeiten",
@@ -113,7 +113,7 @@ const translations = {
     "hero.meta1": "Praxis in Hafenbetrieben",
     "hero.meta2": "Selbstständiger Designer & Kreativer",
     "hero.meta3": "Mehrsprachig",
-    "hero.role": "Grafikdesigner & Digital Creator",
+    "hero.role": "Designer für digitale Markenidentitäten & Webentwickler",
     "hero.statYears": "Jahre Erfahrung",
     "hero.statProjects": "Projekte",
     "about.eyebrow": "Über mich",
@@ -157,7 +157,7 @@ const translations = {
     "contact.error": "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie mir per E-Mail."
   },
   fr: {
-    "hero.eyebrow": "Graphiste & créateur de contenu digital",
+    "hero.eyebrow": "Designer d’identité de marque digitale & développeur web",
     "hero.title": "Designer d’identité de marque digitale & Développeur web",
     "hero.text": "J’associe la rigueur et le sens de l’organisation acquis dans l’environnement portuaire et les opérations commerciales de Tanger Med à ma créativité dans la conception d’identités visuelles, le développement web et les expériences numériques. Mon objectif est de créer des solutions professionnelles alliant esthétique et fonctionnalité, tout en renforçant la présence des marques et la confiance de leurs clients.",
     "hero.primaryBtn": "Voir mes projets",
@@ -165,7 +165,7 @@ const translations = {
     "hero.meta1": "Expérience terrain portuaire",
     "hero.meta2": "Designer freelance & créateur digital",
     "hero.meta3": "Multilingue",
-    "hero.role": "Graphiste & créateur digital",
+    "hero.role": "Designer d’identité de marque digitale & développeur web",
     "hero.statYears": "Années d'expérience",
     "hero.statProjects": "Projets",
     "about.eyebrow": "À propos",
