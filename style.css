@@ -539,21 +539,40 @@ body[dir="ltr"] .hero-meta li + li::before {
 }
 
 .contact-links {
-  display: grid;
-  gap: 12px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
   margin-top: 24px;
-  color: var(--muted);
 }
 
 .contact-links a {
-  width: fit-content;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.25s ease, color 0.25s ease;
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-links a img,
+.contact-links a svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
 }
 
 .contact-links a:hover {
-  color: var(--text);
-  border-color: rgba(120, 224, 255, 0.4);
+  transform: translateY(-5px);
+  border-color: rgba(120, 224, 255, 0.55);
+  background: rgba(120, 224, 255, 0.10);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 
 .contact-form {
